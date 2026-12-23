@@ -1,0 +1,24 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MyNAS</title>
+        <item>
+            <title>1.1.0</title>
+            <pubDate>Wed, 23 Dec 2026 11:44:37 +0900</pubDate>
+            <link>https://frac-tart.github.io/mynas/</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>MyNAS 1.1.0</h2>
+<ul>
+<li>フォルダとファイルにパスワードをかけられるようになりました。</li>
+<li>大切なフォルダとファイルを、削除や上書きができないようにロックできます。</li>
+<li>新しいバージョンを、アプリの中から追加料金なしで受け取れるようになりました。</li>
+<li>オープンソースのライセンスを「ヘルプ」メニューから開けます。</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Frac-tart/mynas/releases/download/v1.1.0/MyNAS-1.1.0.dmg" length="12209131" type="application/octet-stream" sparkle:edSignature="hwGWOycH4eok53xhRhdK24eb/8ekavfB0EfQhSAdPJS+2+YF+zQRWKEqBTGhnvXpRXsta65T51luWY6TtVZJAg=="/>
+        </item>
+    </channel>
+</rss>
