@@ -3,6 +3,40 @@
     <channel>
         <title>MyNAS</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Thu, 31 Dec 2026 23:03:42 +0900</pubDate>
+            <link>https://frac-tart.github.io/mynas/</link>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>MyNAS 1.2.0</h2>
+<ul>
+<li>英語で表示できるようになりました。Macの言語が日本語以外のときは、英語で表示されます。</li>
+<li>Word、Excel、CSV、Markdown、テキストを、アプリの中で編集してNASに保存できます。</li>
+<li>PowerPointを、アニメーションと動画つきのスライドショーで表示できます。</li>
+<li>フォルダとファイルに「暗号化ロック」をかけられます。iPhone・iPadのMyNASでも、同じパスワードで開けます。</li>
+<li>写真の撮影日やカメラなどを「情報を見る」で確認できます。</li>
+<li>お気に入りの項目に星が付きます。</li>
+<li>確認の画面を開いている間に、メニューから下の一覧を操作できてしまう不具合を直しました。</li>
+</ul>
+<h2>English</h2>
+<ul>
+<li>MyNAS is now available in English. It appears in English unless your Mac is set to Japanese.</li>
+<li>Edit Word, Excel, CSV, Markdown, and text files in the app and save them to your NAS.</li>
+<li>Present PowerPoint files as slideshows, with animations and video.</li>
+<li>Protect folders and files with an Encrypted Lock. Open them with the same password in MyNAS for iPhone and iPad.</li>
+<li>See when and how a photo was taken in Get Info.</li>
+<li>Favorites are marked with a star.</li>
+<li>Fixed an issue where menus could act on the list behind an open dialog.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Frac-tart/mynas/releases/download/v1.2.0/MyNAS-1.2.0.dmg" length="10167688" type="application/octet-stream" sparkle:edSignature="InWP9zPKDy95JwAXe/vOSenEH8ShRg3lokWB/0UaQTsURvfzYT6sgCjHHMXXH97jrstPY4SHw1VIi3qthHojBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Frac-tart/mynas/releases/download/v1.2.0/MyNAS3-2.delta" sparkle:deltaFrom="2" length="2466302" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="a2JueokFxmJbrkDpucL+B07QhFwM5+A3Q+pFOG3KOEBHfSEdUGw5hy7xxXGw8Z28b6kaasWs3++ZlxbBt6XgCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Wed, 23 Dec 2026 11:44:37 +0900</pubDate>
             <link>https://frac-tart.github.io/mynas/</link>
@@ -18,7 +52,7 @@
 <li>オープンソースのライセンスを「ヘルプ」メニューから開けます。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/Frac-tart/mynas/releases/download/v1.1.0/MyNAS-1.1.0.dmg" length="12209131" type="application/octet-stream" sparkle:edSignature="hwGWOycH4eok53xhRhdK24eb/8ekavfB0EfQhSAdPJS+2+YF+zQRWKEqBTGhnvXpRXsta65T51luWY6TtVZJAg=="/>
+            <enclosure url="https://github.com/Frac-tart/mynas/releases/download/v1.2.0/MyNAS-1.1.0.dmg" length="12209131" type="application/octet-stream" sparkle:edSignature="hwGWOycH4eok53xhRhdK24eb/8ekavfB0EfQhSAdPJS+2+YF+zQRWKEqBTGhnvXpRXsta65T51luWY6TtVZJAg=="/>
         </item>
     </channel>
 </rss>
