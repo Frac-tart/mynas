@@ -3,6 +3,35 @@
     <channel>
         <title>MyNAS</title>
         <item>
+            <title>1.3.0</title>
+            <pubDate>Sat, 02 Jan 2027 15:34:19 +0900</pubDate>
+            <link>https://frac-tart.github.io/mynas/</link>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>MyNAS 1.3.0</h2>
+<ul>
+<li>別の共有フォルダへ、ファイルとフォルダをコピー・移動できるようになりました。コピーとペーストのほか、ドラッグでも操作できます。</li>
+<li>ウインドウの中で、ファイルとフォルダを別のフォルダや左の共有フォルダへドラッグできます。そのまま放すとコピー、Shiftキーを押しながら放すと移動になります。</li>
+<li>「転送」に、終わった件数と全体の進み具合が表示されます。</li>
+<li>転送の途中でMyNASを終了しても、次に開いてNASにつながると続きから再開します。</li>
+</ul>
+<h2>English</h2>
+<ul>
+<li>Copy and move files and folders to a different shared folder, using copy and paste or by dragging.</li>
+<li>Drag files and folders onto another folder in the window or a shared folder in the sidebar. Drop to copy, or hold Shift while dropping to move.</li>
+<li>Transfers now shows how many items are complete and the overall progress.</li>
+<li>If you quit MyNAS during a transfer, it resumes the next time you open MyNAS and connect to your NAS.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Frac-tart/mynas/releases/download/v1.3.0/MyNAS-1.3.0.dmg" length="10308917" type="application/octet-stream" sparkle:edSignature="+GViW3Ip0Lt8ohb19ISpVpaSASR9M6xvmbP5UHAq5duKq9xwYU+RJkNsvv4EmSfkhyezVP4D4QVzGASNtv8uCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Frac-tart/mynas/releases/download/v1.3.0/MyNAS4-3.delta" sparkle:deltaFrom="3" length="959254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+NdtesUhAIPTJCmjkY0uk1x2f5HeMeNHf2LINRLdC+0hEoi6Kc6lRxxhOz72O5dmXT5L/KWP7SmQ1mryZA3fCQ=="/>
+                <enclosure url="https://github.com/Frac-tart/mynas/releases/download/v1.3.0/MyNAS4-2.delta" sparkle:deltaFrom="2" length="2622810" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Vx3eISuNhr8TDLMpB0rLaFfeLEOgkKxy4lA4lrgHGbjXS8rfYDsePI0EfD/NHk1RFAD+GdAkCEJCGMJarnTpCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Thu, 31 Dec 2026 23:03:42 +0900</pubDate>
             <link>https://frac-tart.github.io/mynas/</link>
@@ -31,7 +60,7 @@
 <li>Fixed an issue where menus could act on the list behind an open dialog.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/Frac-tart/mynas/releases/download/v1.2.0/MyNAS-1.2.0.dmg" length="10167688" type="application/octet-stream" sparkle:edSignature="InWP9zPKDy95JwAXe/vOSenEH8ShRg3lokWB/0UaQTsURvfzYT6sgCjHHMXXH97jrstPY4SHw1VIi3qthHojBg=="/>
+            <enclosure url="https://github.com/Frac-tart/mynas/releases/download/v1.3.0/MyNAS-1.2.0.dmg" length="10167688" type="application/octet-stream" sparkle:edSignature="InWP9zPKDy95JwAXe/vOSenEH8ShRg3lokWB/0UaQTsURvfzYT6sgCjHHMXXH97jrstPY4SHw1VIi3qthHojBg=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/Frac-tart/mynas/releases/download/v1.2.0/MyNAS3-2.delta" sparkle:deltaFrom="2" length="2466302" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="a2JueokFxmJbrkDpucL+B07QhFwM5+A3Q+pFOG3KOEBHfSEdUGw5hy7xxXGw8Z28b6kaasWs3++ZlxbBt6XgCw=="/>
             </sparkle:deltas>
@@ -52,7 +81,7 @@
 <li>オープンソースのライセンスを「ヘルプ」メニューから開けます。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/Frac-tart/mynas/releases/download/v1.2.0/MyNAS-1.1.0.dmg" length="12209131" type="application/octet-stream" sparkle:edSignature="hwGWOycH4eok53xhRhdK24eb/8ekavfB0EfQhSAdPJS+2+YF+zQRWKEqBTGhnvXpRXsta65T51luWY6TtVZJAg=="/>
+            <enclosure url="https://github.com/Frac-tart/mynas/releases/download/v1.3.0/MyNAS-1.1.0.dmg" length="12209131" type="application/octet-stream" sparkle:edSignature="hwGWOycH4eok53xhRhdK24eb/8ekavfB0EfQhSAdPJS+2+YF+zQRWKEqBTGhnvXpRXsta65T51luWY6TtVZJAg=="/>
         </item>
     </channel>
 </rss>
